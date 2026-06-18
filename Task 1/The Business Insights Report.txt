@@ -1,0 +1,17 @@
+The Business Insights Report
+
+1. Which region generates the highest sales?
+    West, followed by East, Central, then South (from your bar chart)
+
+2. Which category is most profitable?
+ 	Technology ($145,454.95 profit), then Office Supplies ($122,490.80), with Furniture far behind 	($18,451.27) — despite all three categories having fairly similar sales (31–36% split each, per pie 	chart). This is your strongest insight: Furniture sells fine but barely profits.
+
+3. Are discounts affecting profit?
+	This depends on your SQL Query 4 results (discount vs avg_profit). Did that query run? If you have the 	output, share it and I'll help you interpret the pattern (typically: higher discounts correlate with lower 	or even negative average profit).
+
+4. Which month performs best?
+	September standout spike, per your line chart, with a smaller dip in February.
+
+5. Key recommendations for management
+	We'll draft 3–4 solid one-liners based on the above (e.g., reconsider discount strategy on Furniture, 	double down on Technology marketing, prepare inventory for September demand).
+
